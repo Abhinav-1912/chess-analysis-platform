@@ -53,3 +53,5 @@ npm-debug.log*
 
 # Docker volumes / data
 data/
+frontend/node_modules/
+node_modules/
